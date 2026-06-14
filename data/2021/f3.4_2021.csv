@@ -1,0 +1,21 @@
+Class of vehicle ,No. of accidents,No. of involvements ,No. of casualties (Killed),No. of casualties (Seriously injured),No. of casualties (Slightly injured),No. of casualties (All)
+Motor vehicles: Motor cycle,3293,3376,16,453,3170,3639
+Motor vehicles: Private car,8107,10702,26,601,10116,10743
+Motor vehicles: Taxi,4153,4637,21,348,5051,5420
+Motor vehicles: Public light bus,742,759,4,73,891,968
+Motor vehicles: Private light bus,88,91,0,10,102,112
+Motor vehicles: Public bus,1845,1888,10,160,2136,2306
+Motor vehicles: Private bus,25,25,0,4,41,45
+Motor vehicles: Light goods vehicle,2995,3316,20,226,3698,3944
+Motor vehicles: Medium goods vehicle,886,944,15,93,1038,1146
+Motor vehicles: Heavy goods vehicle,253,260,6,16,317,339
+Motor vehicles: Tram,55,61,1,15,48,64
+Motor vehicles: Light rail vehicle,5,5,0,2,26,28
+Motor vehicles: Trailer,14,15,2,5,13,20
+Motor vehicles: Village vehicle,4,4,0,1,8,9
+Motor vehicles: Special purpose vehicle,70,73,0,17,75,92
+Motor vehicles: Golf-cart,4,4,0,1,6,7
+Motor vehicles: Others,30,30,0,10,26,36
+Non-motor vehicles: Bicycle,2994,3249,8,508,2601,3117
+Non-motor vehicles: Handcart,11,11,0,1,10,11
+Unknown,53,53,0,6,48,54
